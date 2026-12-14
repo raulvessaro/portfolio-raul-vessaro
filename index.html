@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Portfólio pessoal - Single Page com navegação por âncoras -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio | Raul Beckert Vessaro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu fixo no topo, visível em todas as seções -->
+  <header class="topo">
+    <a class="logo" href="#sobre">Raul Beckert Vessaro</a>
+    <button id="btn-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+      <button id="btn-tema" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Olá! Eu sou <strong>Raul Beckert Vessaro</strong>, estudante de Tecnologia em Ciência de Dados. Tenho interesse em transformar dados em informação útil e, nesta disciplina, estou aprendendo desenvolvimento web para apresentar meus trabalhos online.</p>
+      <h3>Hobbies</h3>
+      <ul class="cartoes">
+        <li>📚 Leitura</li><li>🎮 Jogos</li><li>🎧 Música</li><li>🎱 Sinuca</li>
+      </ul>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <div class="linha">
+        <article><h3>Tecnologia em Ciência de Dados</h3><p>UNINTER · Ensino superior em andamento (incompleto)</p></article>
+        <article><h3>Ensino Médio</h3><p>Concluído</p></article>
+        <article><h3>Cursos</h3><p>Fundamentos da Programação Web (HTML5, CSS3 e JavaScript)</p></article>
+        <article><h3>Idiomas</h3><p>Português (nativo)</p></article>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <div class="linha">
+        <article><h3>Projeto 1: Este portfólio</h3><p>Site pessoal feito com HTML5, CSS3 e JavaScript puros.</p><a href="https://github.com/SEU-USUARIO/portfolio-raul-vessaro" target="_blank" rel="noopener">Ver código</a></article>
+        <article><h3>Projeto 2: Análise exploratória de dados</h3><p>Análise de um conjunto de dados públicos com Python (pandas), com gráficos e conclusões.</p><a href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener">Ver no GitHub</a></article>
+        <article><h3>Projeto 3: Dashboard de vendas</h3><p>Painel com indicadores de vendas fictícias para treino de visualização de dados.</p><a href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener">Ver no GitHub</a></article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <!-- novalidate: a validação é feita por JavaScript (script.js) -->
+      <form id="form-contato" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+        <small class="erro" id="erro-nome"></small>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+        <small class="erro" id="erro-email"></small>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+        <small class="erro" id="erro-mensagem"></small>
+        <button type="submit">Enviar</button>
+        <p id="retorno" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Raul Beckert Vessaro</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
